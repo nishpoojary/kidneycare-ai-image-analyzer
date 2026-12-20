@@ -1,0 +1,58 @@
+# Secrets and local environment settings
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Frontend dependencies and generated builds
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+
+# Local data, outputs, and model weights
+**/uploads/
+**/generated_reports/
+**/trained_models/
+*.keras
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pb
+*.db
+*.sqlite
+*.sqlite3
+/backend/app/rag/sources/*.txt
+/backend/app/rag/embeddings/
+/documentation/model_evaluation/*predictions.csv
+
+# Logs and local editor/OS files
+*.log
+*.log.*
+*.backup
+*-backup
+*.bak
+*.orig
+/backend/*log*.txt
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

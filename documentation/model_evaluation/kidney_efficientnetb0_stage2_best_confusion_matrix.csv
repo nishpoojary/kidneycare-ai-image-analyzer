@@ -1,0 +1,5 @@
+,Normal,Cyst,Stone,Tumor
+Normal,739,1,5,6
+Cyst,0,487,6,0
+Stone,0,1,203,0
+Tumor,0,1,0,341
